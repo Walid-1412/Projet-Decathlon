@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #ffffff;
+}
+
+.title { text-align: center;
+    font-size: 18px;
+    color: black;
+}
+
+/* Logo */
+header img {
+    width: 120px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+
+nav {
+    text-align: center;
+    margin: 15px 0;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #0058a3;
+    font-weight: bold;
+}
+
+nav img {
+    text-align: left;
+    margin-bottom:10px;
+}
+
+video{
+    position: auto;
+    object-fit: cover;
+    width: auto;
+    min-height: 100%;
+    min-width: 100%;
+}
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Titres */
+h1, h2, h3, h4 {
+    color: #0058a3;
+    margin: 15px 0 10px;
+}
+
+/* Texte */
+p {
+    margin-bottom: 10px;
+}
+
+/* Listes */
+ul {
+    margin-left: 20px;
+}
+
+
+
+
+
+
+ 
+
+
+ 
+
